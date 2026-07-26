@@ -1,0 +1,53 @@
+{
+  "manifest_version": 3,
+  "name": "gitted-excalidraw",
+  "version": "0.1.0",
+  "description": "Version-control Excalidraw drawings in a local git repository",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://excalidraw.com/*",
+    "https://app.excalidraw.com/*",
+    "http://localhost/*",
+    "http://127.0.0.1/*"
+  ],
+  "icons": {
+    "16": "icon-16.png",
+    "48": "icon-48.png",
+    "128": "icon-128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://excalidraw.com/*",
+        "https://app.excalidraw.com/*",
+        "http://localhost/*",
+        "http://127.0.0.1/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    },
+    {
+      "matches": [
+        "https://excalidraw.com/*",
+        "https://app.excalidraw.com/*",
+        "http://localhost/*",
+        "http://127.0.0.1/*"
+      ],
+      "js": ["bridge.js"],
+      "run_at": "document_idle",
+      "world": "MAIN"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["icon-16.png", "icon-48.png", "icon-128.png"],
+      "matches": [
+        "https://excalidraw.com/*",
+        "https://app.excalidraw.com/*",
+        "http://localhost/*",
+        "http://127.0.0.1/*"
+      ]
+    }
+  ]
+}

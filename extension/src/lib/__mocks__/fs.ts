@@ -1,0 +1,14 @@
+export const isExcalidrawFile = jest.fn();
+export const pathExists = jest.fn();
+export const resolvePath = jest.fn();
+export const readFileText = jest.fn();
+export const writeFileText = jest.fn();
+export const deletePath = jest.fn();
+export const createDirectory = jest.fn();
+export const renameEntry = jest.fn();
+export const hasGitDir = jest.fn();
+export const listDirectory = jest.fn();
+export const isVisibleDirectory = jest.fn();
+export const listVisibleDirectories = jest.fn();
+export const listAllDirectories = jest.fn();
+export const createFsAdapter = jest.fn();

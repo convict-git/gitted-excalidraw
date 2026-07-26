@@ -1,0 +1,11 @@
+export const initRepo = jest.fn();
+export const ensureMainBranch = jest.fn();
+export const getFileStatus = jest.fn();
+export const annotateTreeWithStatus = jest.fn();
+export const commitFile = jest.fn();
+export const discardFileChanges = jest.fn();
+export const checkoutFileVersion = jest.fn();
+export const listFileHistory = jest.fn();
+export const forcePush = jest.fn();
+export const getRemoteUrl = jest.fn();
+export const setRemoteUrl = jest.fn();
